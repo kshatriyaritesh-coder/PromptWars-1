@@ -1,0 +1,15 @@
+export const AQI_GOOD_MAX = 50;
+export const AQI_SATISFACTORY_MAX = 100;
+export const AQI_MODERATE_MAX = 200;
+export const AQI_POOR_MAX = 300;
+export const AQI_VERY_POOR_MAX = 400;
+export const AQI_MODERATE_MIN = 101;
+export const AQI_POOR_MIN = 201;
+export const AQI_SEVERE_MIN = 301;
+export const AQI_EXTREME_MIN = 351;
+export const AQI_HAZARDOUS_PM25_MIN = 250;
+export const AQI_UNHEALTHY_PM25_MIN = 120;
+export const AQI_DASHBOARD_MAX = 500;
+export const AQI_FORECAST_CHART_MAX = 450;
+export const AQI_SEVERE_DASHBOARD_MIN = 350;
+export const PM25_AQI_RATIO = 0.72;
